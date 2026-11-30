@@ -1,8 +1,8 @@
 {
     "schema_version": 1,
-    "coefficient": 1.539216,
-    "generated_at": "2026-11-29T21:45:09Z",
-    "valid_until": "2026-11-30T21:45:09Z",
+    "coefficient": 1.518818,
+    "generated_at": "2026-11-30T10:00:47Z",
+    "valid_until": "2026-12-01T10:00:47Z",
     "method": "median_of_currency_ratios_v1",
     "sample_count": 5,
     "status": "ok"
